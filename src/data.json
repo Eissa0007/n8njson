@@ -1,0 +1,86 @@
+{
+  "productivity_tool": {
+    "name": "Productivity Hub",
+    "version": "1.0.0",
+    "description": "An interactive productivity tool for categorizing tasks and tracking deadlines.",
+    "categories": [
+      {
+        "id": "cat-work",
+        "name": "Work",
+        "color": "#3b82f6",
+        "icon": "Briefcase"
+      },
+      {
+        "id": "cat-personal",
+        "name": "Personal",
+        "color": "#10b981",
+        "icon": "User"
+      },
+      {
+        "id": "cat-urgent",
+        "name": "Urgent",
+        "color": "#ef4444",
+        "icon": "AlertTriangle"
+      },
+      {
+        "id": "cat-learning",
+        "name": "Learning",
+        "color": "#8b5cf6",
+        "icon": "BookOpen"
+      },
+      {
+        "id": "cat-health",
+        "name": "Wellness",
+        "color": "#ec4899",
+        "icon": "Heart"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task-qq-review",
+        "title": "Quarterly Operations Review",
+        "description": "Gather project performance metrics, organize client feedback, and prepare presentation slides for Q2 review.",
+        "categoryId": "cat-work",
+        "deadline": "2026-06-15",
+        "completed": false,
+        "priority": "high"
+      },
+      {
+        "id": "task-dentist",
+        "title": "Schedule Dental Checkup",
+        "description": "Call the clinic to set up a semi-annual dental cleaning and routine inspection.",
+        "categoryId": "cat-personal",
+        "deadline": "2026-06-20",
+        "completed": false,
+        "priority": "medium"
+      },
+      {
+        "id": "task-react19",
+        "title": "Complete React 19 Mastery Course",
+        "description": "Finish modular videos on asset suspension, server components integration, and custom transitions.",
+        "categoryId": "cat-learning",
+        "deadline": "2026-06-30",
+        "completed": true,
+        "priority": "low"
+      },
+      {
+        "id": "task-hotfix",
+        "title": "Resolve Memory Leak in Server API",
+        "description": "Investigate garbage collection logs and fix unclosed connections to prevent process crashes.",
+        "categoryId": "cat-urgent",
+        "deadline": "2026-06-10",
+        "completed": false,
+        "priority": "high"
+      },
+      {
+        "id": "task-run",
+        "title": "Evening Cardio Routine",
+        "description": "Engage in a 5km outdoor jog followed by core bodyweight flexibility training.",
+        "categoryId": "cat-health",
+        "deadline": "2026-06-09",
+        "completed": false,
+        "priority": "medium"
+      }
+    ]
+  }
+}

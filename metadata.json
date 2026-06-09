@@ -1,0 +1,6 @@
+{
+  "name": "AI JSON Clipper & n8n Router",
+  "description": "An intelligent AI text-to-JSON converter with built-in n8n webhook routing and live node generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
